@@ -1,4 +1,12 @@
 const paths={
+ cup:'<path d="M6 3h12v4c0 5-2.5 8-6 8S6 12 6 7V3Zm0 2H2c0 5 1.7 7 6 7m10-7h4c0 5-1.7 7-6 7M12 15v4m-5 2h10M9 19h6l1 2H8z"/>',
+ world:'<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5C6.5 7 6.5 17 12 21.5 17.5 17 17.5 7 12 2.5Z"/>',
+ music:'<path d="M9 17V6L21 3V15M9 10L21 7"/><ellipse cx="5.8" cy="17.7" rx="3.3" ry="2.8" fill="currentColor"/><ellipse cx="17.7" cy="15.3" rx="3.3" ry="2.8" fill="currentColor"/>',
+ silent:'<path d="M4 3l16 18M9 17v-6m2-6 10-2v12M14 9l7-2"/><ellipse cx="5.8" cy="17.7" rx="3.3" ry="2.8" fill="currentColor"/>',
+ link:'<path d="M9 15l6-6m-4-3 2-2a5 5 0 0 1 7 7l-3 3m-4 4-2 2a5 5 0 0 1-7-7l3-3"/>',
+ copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4c0-1-.5-2-2-2H4C3 2 2 3 2 4v9c0 1 .5 2 2 2h1"/>',
+ check:'<path d="m4 12 5 5L20 6"/>',
+
  new:'<path d="M12 4v16M4 12h16"/>',
  book:'<path d="M12 6c-3-2-6-2.5-10-1v14c4-1.6 7-1 10 1 3-2 6-2.6 10-1V5c-4-1.5-7-1-10 1v14"/>',
  gear:'<path d="m9.5 2-.8 2.4-2 .9-2.2-.7-2 3.6L4.1 10v3.7l-1.6 1.8 2 3.7 2.2-.6 2 1 .8 2.4h5l.8-2.4 2-1 2.2.6 2-3.7-1.6-1.8V10l1.6-1.8-2-3.6-2.2.7-2-.9-.8-2.4z"/><circle cx="12" cy="12" r="3.5"/>',
