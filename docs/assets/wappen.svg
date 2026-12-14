@@ -1,0 +1,13 @@
+<svg viewBox="0 0 100 104" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="gold" x2=".28" y2="1"><stop stop-color="#fff5c3"/><stop offset=".32" stop-color="#f8ce6d"/><stop offset=".65" stop-color="#b97024"/><stop offset=".91" stop-color="#ffdf91"/><stop offset="1" stop-color="#a86021"/></linearGradient>
+ <linearGradient id="base" x2="0" y2="1"><stop stop-color="#962e24"/><stop offset=".5" stop-color="#c53924"/><stop offset="1" stop-color="#5a101b"/></linearGradient>
+</defs>
+<path d="M50 4Q68 14 92 14L90 47Q89 77 50 99Q11 77 10 47L8 14Q32 14 50 4" fill="url(#gold)" stroke="#442311" stroke-width="3"/>
+<path d="M50 13Q65 21 84 21L82 48Q81 70 50 89Q19 70 18 48L16 21Q34 21 50 13" fill="url(#base)" stroke="#673119" stroke-width="3"/>
+<path fill="#29649c" d="M50 15Q65 22 82 22L80 49Q80 69 50 87"/>
+<path fill="#10203d" opacity=".29" d="M50 15L80 48Q80 69 50 87"/>
+<path fill="url(#gold)" stroke="#663119" stroke-width="1.5" d="m25 33 16 11 9-17 9 17 16-11-7 26H32zm8 29h34v6H33z"/>
+<g fill="#fae39b"><circle cx="25" cy="33" r="3"/><circle cx="75" cy="33" r="3"/><circle cx="50" cy="26" r="3.2"/></g>
+<path fill="#922622" d="m50 44 5 6-5 6-5-6z"/>
+</svg>

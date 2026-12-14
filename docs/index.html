@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1e27">
+  <title>Bannerwacht · Das Duell am Zwillingssee</title>
+  <meta name="description" content="Stelle deine Waldtiere auf und erobere die gegnerische Fahne. Ein taktisches Duell gegen den Computer oder zu zweit am selben Gerät.">
+  <link rel="icon" href="assets/wappen.svg">
+  <link rel="preload" href="assets/Lora_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/tal.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="ui.js"></script>
+</head>
+<body>
+  <div class="scene" aria-hidden="true"></div>
+  <div class="shell">
+    <header>
+      <button class="tool new" data-act="new" title="Neue Partie" aria-label="Neue Partie"><span data-icon="new"></span><span>Neue Partie</span></button>
+      <h1><i></i><img src="assets/wappen.svg" alt="">Bannerwacht<i></i></h1>
+      <nav aria-label="Spielmenü">
+        <button class="tool" data-act="rules" aria-label="Spielregeln" title="Spielregeln"><span data-icon="book"></span><span>Spielregeln</span></button>
+        <button class="tool only" data-act="sound" id="sound" aria-label="Ton ausschalten" title="Ton ausschalten"><span data-icon="sound"></span></button>
+        <button class="tool only" data-act="settings" aria-label="Einstellungen" title="Einstellungen"><span data-icon="gear"></span></button>
+      </nav>
+    </header>
+    <main>
+      <aside class="ledger panel" aria-label="Verbleibende Figuren">
+        <div class="ledger-inner" id="ledger"></div>
+      </aside>
+      <section id="field" aria-label="Spielbrett">
+        <div class="rim" aria-hidden="true"></div>
+        <div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
+        <div id="coords" aria-hidden="true"></div>
+        <div id="grid" role="group" aria-label="10 mal 10 Felder"></div>
+        <div class="pond pond-l" aria-hidden="true"></div><div class="pond pond-r" aria-hidden="true"></div>
+        <div id="fx" aria-hidden="true"></div>
+      </section>
+      <div class="players" id="players"></div>
+      <section class="panel command" aria-label="Partie" id="command"></section>
+      <button class="mobileRoster tool" data-act="roster"><span data-icon="people"></span>Figuren</button>
+    </main>
+  </div>
+  <div id="message" role="status" aria-live="polite"></div>
+  <div id="live" class="sr" aria-live="polite"></div>
+  <dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+  <div id="cover" hidden></div>
+  <noscript>Bitte aktiviere JavaScript in deinem Browser, um Bannerwacht zu spielen.</noscript>
+</body>
+</html>
